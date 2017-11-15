@@ -1,0 +1,1 @@
+iTerm2 fix arrow keys: https://coderwall.com/p/gfmwlw/fixing-arrow-keys-in-iterm-2
